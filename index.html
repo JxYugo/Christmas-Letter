@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Letter for Vateen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="snowfall" aria-hidden="true">
+  <div class="snowflake" style="left: 5%; width:8px; height:8px; animation-duration: 10s; animation-delay: 0s;"></div>
+  <div class="snowflake" style="left: 15%; width:5px; height:5px; animation-duration: 8s; animation-delay: 2s;"></div>
+  <div class="snowflake" style="left: 25%; width:7px; height:7px; animation-duration: 12s; animation-delay: 1s;"></div>
+  <div class="snowflake" style="left: 35%; width:4px; height:4px; animation-duration: 9s; animation-delay: 3s;"></div>
+  <div class="snowflake" style="left: 45%; width:6px; height:6px; animation-duration: 11s; animation-delay: 5s;"></div>
+  <div class="snowflake" style="left: 55%; width:8px; height:8px; animation-duration: 10s; animation-delay: 4s;"></div>
+  <div class="snowflake" style="left: 65%; width:5px; height:5px; animation-duration: 13s; animation-delay: 2s;"></div>
+  <div class="snowflake" style="left: 75%; width:7px; height:7px; animation-duration: 9s; animation-delay: 6s;"></div>
+  <div class="snowflake" style="left: 85%; width:6px; height:6px; animation-duration: 12s; animation-delay: 3s;"></div>
+  <div class="snowflake" style="left: 95%; width:4px; height:4px; animation-duration: 10s; animation-delay: 7s;"></div>
+</div>
+
+
+<div class="container">
+  <div class="envelope-wrapper">
+    <div class="envelope">
+      <div class="letter">
+        <div class="text">
+          <strong>Dear Vateen,</strong>
+          <p>You are the best christmas gift I have ever received. Your love and kindness helps me grow
+          into a better, kinder, and more understanding person. Meeting you has made me become able
+          to dream again.</p>
+          <p>I hope that you never forget how precious you are to this world,
+           I wish for your good health, and for the light in your soul to never dim. Merry Christmas, and I love you, my love!</p>
+        </div>
+      </div>
+        <div class="tree">
+            <div class="layer top"></div>
+            <div class="layer middle"></div>
+            <div class="layer bottom"></div>
+            <div class="trunk"></div>
+            <div class="star"></div>
+        </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const envelope = document.querySelector('.envelope-wrapper');
+envelope.addEventListener('click', () => {
+  envelope.classList.toggle('flap');
+});
+</script>
+
+</body>
+</html>
+
